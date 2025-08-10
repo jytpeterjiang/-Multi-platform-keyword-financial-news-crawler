@@ -1,0 +1,12 @@
+在获取到新闻的url后，模仿之前的bloomberg，发送请求并对服务器返回的html进行解析并重新填充content字段，具体定位如下
+由于返回的文章结构不一致，我目前总结了以下3个标签来帮助你填充content字段：
+1:<div id="RegularArticle-ArticleBody-5" style="box-sizing:border-box;display:block;min-height:1000px;position:relative;">
+更具体一点，在这个标签下的
+<span style="font-size:24px;line-height:32px;box-sizing:border-box;">中
+格式为一长条完整文本，直接添加到content字段即可。
+2:"articleBodyText"
+格式为一长条完整文本，直接添加到content字段即可。
+3:<div style="box-sizing:border-box;display:block;margin-block-end:18px;margin-block-start:18px;margin-inline-end:0px;margin-inline-start:0px;padding-right:20px;position:relative;">
+格式为一个标签一段文本，你需要将所有段落合成一长条完整文本，并添加到content字段中。
+如果找不到以上三个标签或是三个标签都为空或任何找不到的情况，则content字段不变，保持之前的获取逻辑
+请你先单独调试好获取一篇文章完整内容的新功能，再添加进该平台的代码中测试，最后再整合到整个项目里，用户可以自选是否要爬取该平台新闻的完整内容

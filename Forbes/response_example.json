@@ -1,0 +1,690 @@
+{
+    "message": {
+        "reply": {
+            "userInput": "apple",
+            "summary": "Apple designs, manufactures, and sells smartphones, personal computers, tablets, wearables, and accessories, along with related services.  Apple products are sometimes discounted during events like Amazon Prime Day, with deals often ranging from 10% to 40% off.  Examples include iPads, MacBooks, AirPods, and Apple Watches.",
+            "summaryWithCitations": "Apple designs, manufactures, and sells smartphones, personal computers, tablets, wearables, and accessories, along with related services. [2]  Apple products are sometimes discounted during events like Amazon Prime Day, with deals often ranging from 10% to 40% off. [1, 3]  Examples include iPads, MacBooks, AirPods, and Apple Watches."
+        },
+        "overviewResults": [
+            {
+                "naturalId": "blogAndPostId/blog/post/4983-62ce0913dbb40c0001366738",
+                "url": "http://www.forbes.com/sites/forbes-personal-shopper/2025/07/11/best-prime-day-apple-deals/",
+                "title": "30+ Best Prime Day Apple Deals—These All-Time Low Prices May End Tonight",
+                "date": "07/11/2025",
+                "image": "https://specials-images.forbesimg.com/imageserve/6870ffa71d8f7aeeb2b232fc/960x0.jpg",
+                "channel": "channel_94",
+                "section": "",
+                "authorName": "Bianca Alvarez"
+            },
+            {
+                "naturalId": "",
+                "url": "http://www.forbes.com/companies/apple/",
+                "title": "Apple | AAPL Stock Price, Company Overview \u0026 News",
+                "date": "",
+                "image": "",
+                "channel": "",
+                "section": "",
+                "authorName": ""
+            },
+            {
+                "naturalId": "",
+                "url": "http://www.forbes.com/sites/forbes-personal-shopper/2025/07/08/best-prime-day-apple-deals/",
+                "title": "The 25 Best Prime Day Apple Deals: Save Up To 40% On AirPods And More",
+                "date": "",
+                "image": "",
+                "channel": "",
+                "section": "",
+                "authorName": ""
+            },
+            {
+                "naturalId": "blogAndPostId/blog/post/5678-68710c65251b2d79f13adcaa",
+                "url": "http://www.forbes.com/sites/kateoflahertyuk/2025/07/14/ios-26-which-iphones-can-run-apples-new-software/",
+                "title": "iOS 26—Which iPhones Can Run Apple’s New Software?",
+                "date": "07/14/2025",
+                "image": "https://specials-images.forbesimg.com/imageserve/671bb9730e85ba33171c6420/960x0.jpg",
+                "channel": "channel_74",
+                "section": "section_1275",
+                "authorName": "Kate O'Flaherty"
+            },
+            {
+                "naturalId": "blogAndPostId/blog/post/1742-688cf09803001c5ae6c40d2f",
+                "url": "http://www.forbes.com/sites/ewanspence/2025/08/01/apple-news-headlines-iphone-17-price-iphone-17-pro-specs-ipados-macbook/",
+                "title": "Apple Loop: iPhone 17 Pro Upgrades, iPadOS Success, iPhone 17 Price Shock",
+                "date": "08/01/2025",
+                "image": "https://specials-images.forbesimg.com/imageserve/66edada0f4e1bdd553c769f6/960x0.jpg",
+                "channel": "channel_74",
+                "section": "section_1162",
+                "authorName": "Ewan Spence"
+            }
+        ],
+        "searchResults": [
+            {
+                "url": "http://www.forbes.com/sites/forbes-personal-shopper/2025/07/11/best-prime-day-apple-deals/",
+                "naturalId": "blogAndPostId/blog/post/4983-62ce0913dbb40c0001366738",
+                "title": "30+ Best Prime Day Apple Deals—These All-Time Low Prices May End Tonight",
+                "authorName": "Bianca Alvarez",
+                "updatedTimestamp": 1752238768210,
+                "authorType": "Forbes Staff",
+                "date": 1752238768210,
+                "channel": "channel_94",
+                "image": "https://specials-images.forbesimg.com/imageserve/6870ffa71d8f7aeeb2b232fc/960x0.jpg",
+                "description": "We rounded up the best Prime Day Apple deals that are still live, including 24% off a MacBook Air and 32% off the AirPods Pro 2s. Shop now before Prime Day ends tonight.",
+                "authorURL": "https://www.forbes.com/sites/forbes-personal-shopper",
+                "authorNaturalId": "blogAuthorId/blog/author/7242940"
+            },
+            {
+                "url": "http://www.forbes.com/sites/ewanspence/2025/08/01/apple-news-headlines-iphone-17-price-iphone-17-pro-specs-ipados-macbook/",
+                "naturalId": "blogAndPostId/blog/post/1742-688cf09803001c5ae6c40d2f",
+                "title": "Apple Loop: iPhone 17 Pro Upgrades, iPadOS Success, iPhone 17 Price Shock",
+                "authorName": "Ewan Spence",
+                "updatedTimestamp": 1754078073127,
+                "authorType": "Contributor",
+                "date": 1754078073127,
+                "channel": "channel_74",
+                "section": "section_1162",
+                "image": "https://specials-images.forbesimg.com/imageserve/66edada0f4e1bdd553c769f6/960x0.jpg",
+                "description": "This week’s Apple headlines; iPhone 17 pricing, iPhone 17 Pro’s display upgrade, cheaper MacBook details, iPadOS 26 success, Tim Cook’s AI shopping list, an iPhone milestone, and more...",
+                "authorURL": "http://www.forbes.com/sites/ewanspence/",
+                "authorNaturalId": "blogAuthorId/blog/author/141523"
+            },
+            {
+                "url": "http://www.forbes.com/sites/prakharkhanna/2025/07/30/apple-adds-human-touch-to-online-shopping-in-india-with-specialist-over-video/",
+                "naturalId": "blogAndPostId/blog/post/51621-688a6a523952c50a11a725aa",
+                "title": "Apple Adds A Human Touch To Online Shopping In India",
+                "authorName": "Prakhar Khanna",
+                "updatedTimestamp": 1753995488584,
+                "authorType": "Contributor",
+                "date": 1753902652488,
+                "channel": "channel_74",
+                "section": "section_1162",
+                "image": "https://specials-images.forbesimg.com/imageserve/67f2439e4870952735d317f2/960x0.jpg",
+                "description": "Apple brings real-time expert support over video to its India online store, helping customers make informed decisions with a more guided and personal experience.\n",
+                "authorURL": "https://www.forbes.com/sites/prakharkhanna",
+                "authorNaturalId": "blogAuthorId/blog/author/5010736"
+            },
+            {
+                "url": "http://www.forbes.com/sites/kateoflahertyuk/2025/07/14/ios-26-which-iphones-can-run-apples-new-software/",
+                "naturalId": "blogAndPostId/blog/post/5678-68710c65251b2d79f13adcaa",
+                "title": "iOS 26—Which iPhones Can Run Apple’s New Software?",
+                "authorName": "Kate O'Flaherty",
+                "updatedTimestamp": 1752574240450,
+                "authorType": "Contributor",
+                "date": 1752477878243,
+                "channel": "channel_74",
+                "section": "section_1275",
+                "image": "https://specials-images.forbesimg.com/imageserve/671bb9730e85ba33171c6420/960x0.jpg",
+                "description": "Apple's iOS 26 is coming soon, along with a bunch of cool features. So, which iPhones are compatible with Apple’s new software and what does that mean for your security?",
+                "authorURL": "https://www.forbes.com/sites/kateoflahertyuk",
+                "authorNaturalId": "blogAuthorId/blog/author/3337005"
+            },
+            {
+                "url": "http://www.forbes.com/sites/davidphelan/2025/07/14/apple-announces-new-savings-on-all-iphones-ipads-and-more-here-in-days-iphone-16-pro-max/",
+                "naturalId": "blogAndPostId/blog/post/4896-6875781e0d7b3b51d19e0765",
+                "title": "Apple Announces New Savings On All iPhones, iPads And More, Here In Days",
+                "authorName": "David Phelan",
+                "updatedTimestamp": 1752529341773,
+                "authorType": "Contributor",
+                "date": 1752529341773,
+                "channel": "channel_74",
+                "section": "section_1162",
+                "image": "https://specials-images.forbesimg.com/imageserve/67aa7c4a3506b13e7961efe4/960x0.jpg",
+                "description": "Tax-free holidays are happening in nine U.S. states in the coming days, across products from Macs to iPads and even iPhones in some states. Here’s all you need to know.",
+                "authorURL": "https://www.forbes.com/newsletters/appleunboxed",
+                "authorNaturalId": "blogAuthorId/blog/author/2793518"
+            },
+            {
+                "url": "http://www.forbes.com/sites/ewanspence/2025/07/11/apple-news-headlines-iphone-17-pro-iphone-fold-macbook-pro-ios-26-slow-horses/",
+                "naturalId": "blogAndPostId/blog/post/1742-6871500e4015d263ba9e4e68",
+                "title": "Apple Loop: iPhone Fold Launch Plans, iPhone 17 Pro Design Leaks, MacBook Pro’s Magical Update",
+                "authorName": "Ewan Spence",
+                "updatedTimestamp": 1752257438281,
+                "authorType": "Contributor",
+                "date": 1752257438281,
+                "channel": "channel_74",
+                "section": "section_1162",
+                "image": "https://specials-images.forbesimg.com/imageserve/66edada0f4e1bdd553c769f6/960x0.jpg",
+                "description": "This week’s Apple headlines; iPhone 17 Pro design leaks, iPhone Fold plans, Apple COO steps down, MacBook Pro’s magical update, iOS 26 secrets, Slow Horses returns, and more...",
+                "authorURL": "http://www.forbes.com/sites/ewanspence/",
+                "authorNaturalId": "blogAuthorId/blog/author/141523"
+            },
+            {
+                "url": "http://www.forbes.com/sites/moorinsights/2025/07/07/spatial-computing-takes-the-lead-for-apple-at-wwdc-25/",
+                "naturalId": "blogAndPostId/blog/post/3706-686c4332ffceb8485f0d3af5",
+                "title": "Spatial Computing Takes The Lead For Apple At WWDC 25",
+                "authorName": "Anshel Sag",
+                "updatedTimestamp": 1751927648668,
+                "authorType": "Contributor",
+                "date": 1751927648668,
+                "channel": "channel_74",
+                "section": "section_1574",
+                "image": "https://specials-images.forbesimg.com/imageserve/686c48b0f7fd2898a9ece5c0/960x0.jpg",
+                "description": "Apple's announcements about VisionOS 26 at WWDC highlight the importance of spatial computing for the company and how it fits into Apple's product strategy.",
+                "authorURL": "http://www.forbes.com/sites/moorinsights/",
+                "authorNaturalId": "blogAuthorId/blog/author/5000300"
+            },
+            {
+                "url": "http://www.forbes.com/sites/forbes-personal-shopper/2025/07/11/prime-day-apple-watch-deals/",
+                "naturalId": "blogAndPostId/blog/post/4983-686cde92cb23122d7c0e90f4",
+                "title": "Only Hours Left To Get The Best Prime Day Apple Watch Deals—But You Can Still Save Up To 35%",
+                "authorName": "Dave Johnson",
+                "updatedTimestamp": 1752276762318,
+                "authorType": "Forbes Staff",
+                "date": 1752276762318,
+                "channel": "channel_94",
+                "image": "https://specials-images.forbesimg.com/imageserve/68719736b2f54667c4764c6d/960x0.jpg",
+                "description": "With just hours left in the sale, our tech and deals editors found the best Prime Day Apple Watch deals that remain, including steep discounts on the latest models. ",
+                "authorURL": "http://www.forbes.com/sites/davejohnson/",
+                "authorNaturalId": "blogAuthorId/blog/author/5000663"
+            },
+            {
+                "url": "http://www.forbes.com/sites/ewanspence/2025/07/13/apple-macbook-pro-macbook-air-apple-silicon-m5-ipad-pro-new-macbook-pro-delayed/",
+                "naturalId": "blogAndPostId/blog/post/1742-6873cffcff116f1c7167b92b",
+                "title": "Apple Prepares To Delay The Next MacBook Pro",
+                "authorName": "Ewan Spence",
+                "updatedTimestamp": 1752450221907,
+                "authorType": "Contributor",
+                "date": 1752421204008,
+                "channel": "channel_74",
+                "section": "section_1162",
+                "image": "https://specials-images.forbesimg.com/imageserve/64a03b72077ae0326b09d953/960x0.jpg",
+                "description": "Apple is on course to release the new iPhone 17 family in September, but the outlook for the MacBook is not as rosy. Apple looks to have delayed their release into 2026.",
+                "authorURL": "http://www.forbes.com/sites/ewanspence/",
+                "authorNaturalId": "blogAuthorId/blog/author/141523"
+            },
+            {
+                "url": "http://www.forbes.com/sites/zakdoffman/2025/07/18/ios-26-apples-iphone-upgrade-may-be-bad-news-for-google/",
+                "naturalId": "blogAndPostId/blog/post/6533-6879e67eeaea871439823f36",
+                "title": "Apple’s Next iPhone Upgrade May Be Bad News For Google",
+                "authorName": "Zak Doffman",
+                "updatedTimestamp": 1752858380274,
+                "authorType": "Contributor",
+                "date": 1752823580576,
+                "channel": "channel_74",
+                "section": "section_1275",
+                "image": "https://specials-images.forbesimg.com/imageserve/67bc547271582650e6ff9b66/960x0.jpg?cropX1=296\u0026cropX2=2237\u0026cropY1=320\u0026cropY2=1411",
+                "description": "Apple’s iOS 26 messaging could hit Google hard — what to know.",
+                "authorURL": "https://www.forbes.com/sites/zakdoffman",
+                "authorNaturalId": "blogAuthorId/blog/author/3339159"
+            },
+            {
+                "url": "http://www.forbes.com/sites/devpatnaik/2025/07/28/apples-ai-about-face-isnt-a-failure-its-a-lesson-in-how-to-innovate/",
+                "naturalId": "blogAndPostId/blog/post/51666-6888296b4a46d730aeae9eef",
+                "title": "Apple’s AI About-Face Isn’t A Failure. It’s A Lesson In How To Innovate.",
+                "authorName": "Dev Patnaik",
+                "updatedTimestamp": 1753755888207,
+                "authorType": "Contributor",
+                "date": 1753755888207,
+                "channel": "channel_6",
+                "section": "section_1119",
+                "image": "https://specials-images.forbesimg.com/imageserve/68882c335d3a5031006a70c1/960x0.jpg",
+                "description": "Apple’s pivot reveals a core truth: real innovation requires knowing whether you’re strength is in being able to dream it, build it, or scale it—and acting accordingly.",
+                "authorURL": "https://www.forbes.com/sites/devpatnaik",
+                "authorNaturalId": "blogAuthorId/blog/author/5011066"
+            },
+            {
+                "url": "http://www.forbes.com/sites/ewanspence/2025/07/03/apple-news-headlines-iphone-17-display-iphone-fold-macbook-pro-m5-beats-airpods-sleep/",
+                "naturalId": "blogAndPostId/blog/post/1742-68666639aeae1c3dee3996cc",
+                "title": "Apple Loop: iPhone Fold Launch Dates, The Apple Logo Mystery, Surprise iPhone 17 Upgrade",
+                "authorName": "Ewan Spence",
+                "updatedTimestamp": 1751653800000,
+                "authorType": "Contributor",
+                "date": 1751653800000,
+                "channel": "channel_74",
+                "section": "section_1162",
+                "image": "https://specials-images.forbesimg.com/imageserve/63e41d3eb8be401e84afab15/960x0.jpg",
+                "description": "This week’s Apple headlines; a surprise iPhone upgrade, iPhone Fold launch date, the mystery of the Apple logo, waiting for the MacBook Pro, F1 The Movie saves cinema, and more...",
+                "authorURL": "http://www.forbes.com/sites/ewanspence/",
+                "authorNaturalId": "blogAuthorId/blog/author/141523"
+            },
+            {
+                "url": "http://www.forbes.com/sites/ewanspence/2025/06/13/apple-news-headlines-wwdc-iphone-ios-macos-ipad-pro-ipados-finder/",
+                "naturalId": "blogAndPostId/blog/post/1742-684c676d860645650c64c9db",
+                "title": "Apple Loop: Apple Confirms iPhone’s AI Failures, Finder’s Uncomfortable Chain, WWDC’s Successful Retreat",
+                "authorName": "Ewan Spence",
+                "updatedTimestamp": 1749847385437,
+                "authorType": "Contributor",
+                "date": 1749847244819,
+                "channel": "channel_74",
+                "section": "section_1162",
+                "image": "https://specials-images.forbesimg.com/imageserve/684c67d223b767a549e8bd69/960x0.jpg",
+                "description": "This week’s Apple headlines from WWDC: Apple’s explanation of its AI failure, new features for iOS 26, macOS 26 and iPad OS 26, an uncomfortable change for Finder, multitasking on the iPad, and more...",
+                "authorURL": "http://www.forbes.com/sites/ewanspence/",
+                "authorNaturalId": "blogAuthorId/blog/author/141523"
+            },
+            {
+                "url": "http://www.forbes.com/sites/davidphelan/2025/06/16/ios-26-new-release-apple-quietly-delivers-unprecedented-iphone-update/",
+                "naturalId": "blogAndPostId/blog/post/4896-684d861fc7c42e48e0c044eb",
+                "title": "iOS 26 New iPhone Release: Apple Delivers Unprecedented Update",
+                "authorName": "David Phelan",
+                "updatedTimestamp": 1750100400809,
+                "authorType": "Contributor",
+                "date": 1750100400809,
+                "channel": "channel_74",
+                "section": "section_1162",
+                "image": "https://specials-images.forbesimg.com/imageserve/68506870d577423e572ea93b/960x0.jpg",
+                "description": "Just days into the developer beta release cycle for the next iPhone software, Apple has slipped out a new update already. ",
+                "authorURL": "https://www.forbes.com/newsletters/appleunboxed",
+                "authorNaturalId": "blogAuthorId/blog/author/2793518"
+            },
+            {
+                "url": "http://www.forbes.com/sites/zakdoffman/2025/07/29/apples-aggressive-iphone-update-has-profound-implications/",
+                "naturalId": "blogAndPostId/blog/post/6533-68884ee73a2aad2fe3bf5239",
+                "title": "Apple’s ‘Aggressive’ iPhone Update Has ‘Profound Implications’",
+                "authorName": "Zak Doffman",
+                "updatedTimestamp": 1753778090266,
+                "authorType": "Contributor",
+                "date": 1753766292267,
+                "channel": "channel_74",
+                "section": "section_1275",
+                "image": "https://specials-images.forbesimg.com/imageserve/688858dc4e1e709b2ac1c008/960x0.jpg?cropX1=319\u0026cropX2=1817\u0026cropY1=1059\u0026cropY2=1903",
+                "description": "Apple’s new update is a game-changer — what to know.",
+                "authorURL": "https://www.forbes.com/sites/zakdoffman",
+                "authorNaturalId": "blogAuthorId/blog/author/3339159"
+            },
+            {
+                "url": "http://www.forbes.com/sites/davidphelan/2025/06/23/apple-store-makes-unusual-new-free-offer-worth-up-to-199/",
+                "naturalId": "blogAndPostId/blog/post/4896-68596d5f4fd1724ace14fa4f",
+                "title": "Apple Makes Rare New Free Offer Worth Up To $199",
+                "authorName": "David Phelan",
+                "updatedTimestamp": 1750790731698,
+                "authorType": "Contributor",
+                "date": 1750691411384,
+                "channel": "channel_74",
+                "section": "section_1162",
+                "image": "https://specials-images.forbesimg.com/imageserve/67e2b54b96f4cb2606aecc7c/960x0.jpg",
+                "description": "Apple’s back-to-school promotion is underway and this year it’s taken a different route.",
+                "authorURL": "https://www.forbes.com/newsletters/appleunboxed",
+                "authorNaturalId": "blogAuthorId/blog/author/2793518"
+            },
+            {
+                "url": "http://www.forbes.com/sites/davidphelan/2025/07/30/apple-ios-186-new-iphone-software-should-you-upgrade/",
+                "naturalId": "blogAndPostId/blog/post/4896-688a6c7e96b5c03029c4a92f",
+                "title": "Apple iOS 18.6 New iPhone Software: Should You Upgrade?",
+                "authorName": "David Phelan",
+                "updatedTimestamp": 1753903258557,
+                "authorType": "Contributor",
+                "date": 1753903242961,
+                "channel": "channel_74",
+                "section": "section_1162",
+                "image": "https://specials-images.forbesimg.com/imageserve/688a6ee7d36afdd618a985b6/960x0.jpg",
+                "description": "What could be the final iPhone update for iOS 18 has just landed — read on to find out whether you should update to it or not.",
+                "authorURL": "https://www.forbes.com/newsletters/appleunboxed",
+                "authorNaturalId": "blogAuthorId/blog/author/2793518"
+            },
+            {
+                "url": "http://www.forbes.com/sites/davidphelan/2025/07/09/major-new-iphone-update-means-calls-and-imessage-will-never-be-the-same-again/",
+                "naturalId": "blogAndPostId/blog/post/4896-686e75a50bcef4371132049e",
+                "title": "Major New iPhone Update Means Calls And iMessage Will Never Be The Same Again",
+                "authorName": "David Phelan",
+                "updatedTimestamp": 1752071000212,
+                "authorType": "Contributor",
+                "date": 1752071000212,
+                "channel": "channel_74",
+                "section": "section_1162",
+                "image": "https://specials-images.forbesimg.com/imageserve/686e7712e78f8292e8cffa9f/960x0.jpg",
+                "description": "Users in the EU will shortly see an upgrade which will change how the iPhone works for calls and texts. ",
+                "authorURL": "https://www.forbes.com/newsletters/appleunboxed",
+                "authorNaturalId": "blogAuthorId/blog/author/2793518"
+            },
+            {
+                "url": "http://www.forbes.com/sites/ewanspence/2025/07/25/apple-news-headlines-iphone-17-design-iphone-fold-display-ios-26-macbook-pro-mls/",
+                "naturalId": "blogAndPostId/blog/post/1742-6883ea6ae4a7aa5e00565c4a",
+                "title": "Apple Loop: iPhone 17 Upgrades, iPhone Fold Specs Leak, MacBook Pro Release Dates",
+                "authorName": "Ewan Spence",
+                "updatedTimestamp": 1753476455412,
+                "authorType": "Contributor",
+                "date": 1753476455412,
+                "channel": "channel_74",
+                "section": "section_1162",
+                "image": "https://specials-images.forbesimg.com/imageserve/672ea7e95d2d39f9f0ab6ed2/960x0.jpg",
+                "description": "This week’s Apple headlines; iPhone 17 design leaks, iPhone Fold specs, iOS 26 updates, iPad Pro’s big change, MacBook Pro release dates, MLS on Apple TV, and more…",
+                "authorURL": "http://www.forbes.com/sites/ewanspence/",
+                "authorNaturalId": "blogAuthorId/blog/author/141523"
+            },
+            {
+                "url": "http://www.forbes.com/sites/ewanspence/2025/06/15/apple-macbook-air-discount-apple-silicon-m4-apple-store-new-macbook-air/",
+                "naturalId": "blogAndPostId/blog/post/1742-684dd27bdf074b213a12b299",
+                "title": "Apple Confirms New MacBook Air Special Offer",
+                "authorName": "Ewan Spence",
+                "updatedTimestamp": 1750005689330,
+                "authorType": "Contributor",
+                "date": 1750005689330,
+                "channel": "channel_74",
+                "section": "section_1162",
+                "image": "https://specials-images.forbesimg.com/imageserve/635e8670c5f85ac7a1876e01/960x0.jpg",
+                "description": "The latest consumer-focused macOS laptops have picked up a significant discount as the first M4 MacBook Air laptops arrive in the US Apple Store.",
+                "authorURL": "http://www.forbes.com/sites/ewanspence/",
+                "authorNaturalId": "blogAuthorId/blog/author/141523"
+            },
+            {
+                "url": "http://www.forbes.com/sites/ewanspence/2025/06/22/apple-news-headlines-iphone-17-pro-ios-26-ipados-multitasking-macbook-pro-upgrade/",
+                "naturalId": "blogAndPostId/blog/post/1742-6855705f67beea145138056d",
+                "title": "Apple Loop: iPhone 17 Pro Release Date, Apple Challenges AI Assumptions, iPad Pro Multitasking Explained",
+                "authorName": "Ewan Spence",
+                "updatedTimestamp": 1750622754715,
+                "authorType": "Contributor",
+                "date": 1750622754715,
+                "channel": "channel_74",
+                "section": "section_1162",
+                "image": "https://specials-images.forbesimg.com/imageserve/67030288fb071bcbafdc4341/960x0.jpg",
+                "description": "Taking a look back at this week’s news and headlines from Apple; iPhone 17 and iPhone 17 Pro launch dates, MacBook Pro upgrade details, iPad multitasking, Apple challenges AI assumptions, and more...",
+                "authorURL": "http://www.forbes.com/sites/ewanspence/",
+                "authorNaturalId": "blogAuthorId/blog/author/141523"
+            },
+            {
+                "url": "http://www.forbes.com/sites/roomykhan/2025/07/03/apples-big-ai-bet-could-perplexity-be-a-game-changer/",
+                "naturalId": "blogAndPostId/blog/post/4857-68661803140d35294ea095e9",
+                "title": "Apple’s Big AI Bet: Could Perplexity Be A Game Changer?",
+                "authorName": "Roomy Khan",
+                "updatedTimestamp": 1751546795338,
+                "authorType": "Contributor",
+                "date": 1751543957330,
+                "channel": "channel_72",
+                "section": "section_1090",
+                "image": "https://specials-images.forbesimg.com/imageserve/68666f41e816089db3a61f8c/960x0.jpg",
+                "description": "Apple’s Perplexity deal puts it on offense! Game-changing acquisition could create the first AI orchestration platform and deliver the “wow” Apple is known for.",
+                "authorURL": "http://www.forbes.com/sites/roomykhan/",
+                "authorNaturalId": "blogAuthorId/blog/author/2722645"
+            },
+            {
+                "url": "http://www.forbes.com/sites/davidbirch/2024/08/14/apple-opens-up-this-is-huge/",
+                "naturalId": "blogAndPostId/blog/post/50490-66bd615b2aaa605dc38ac4ef",
+                "title": "Apple Opens Up. This Is Huge.",
+                "authorName": "David G.W. Birch",
+                "updatedTimestamp": 1727941553261,
+                "authorType": "Contributor",
+                "date": 1723690200563,
+                "channel": "channel_72",
+                "section": "section_1096",
+                "image": "https://specials-images.forbesimg.com/imageserve/66bd61da09f2a5ae03bc6d4f/960x0.jpg?cropX1=0\u0026cropX2=3000\u0026cropY1=220\u0026cropY2=1907",
+                "description": "Apple’s move will add both security and convenience to many kinds of digital wallet. Digital wallets will be become the key channel between customers and brands.",
+                "authorURL": "http://www.forbes.com/sites/davidbirch",
+                "authorNaturalId": "blogAuthorId/blog/author/5001068"
+            },
+            {
+                "url": "http://www.forbes.com/sites/zakdoffman/2025/07/18/apple-warning-do-not-call-this-number-on-your-iphone/",
+                "naturalId": "blogAndPostId/blog/post/6533-6879f99b8a51787cc9c378af",
+                "title": "Apple Warning—Do Not Make These Calls On Your iPhone",
+                "authorName": "Zak Doffman",
+                "updatedTimestamp": 1752857985847,
+                "authorType": "Contributor",
+                "date": 1752826367823,
+                "channel": "channel_74",
+                "section": "section_1275",
+                "image": "https://specials-images.forbesimg.com/imageserve/6809f4ccb7425fac843d5baa/960x0.jpg?cropX1=196\u0026cropX2=1898\u0026cropY1=338\u0026cropY2=1294",
+                "description": "Never call these numbers on your smartphone.",
+                "authorURL": "https://www.forbes.com/sites/zakdoffman",
+                "authorNaturalId": "blogAuthorId/blog/author/3339159"
+            },
+            {
+                "url": "http://www.forbes.com/sites/stevenaquino/2024/06/25/apples-help-me-choose-mac-buying-tool-drives-accessibility-as-hard-as-it-does-capitalism/",
+                "naturalId": "blogAndPostId/blog/post/50242-667b3f0cf9479e77e69acb02",
+                "title": "Apple’s ‘Help Me Choose’ Mac Buying Tool Drives Accessibility As Hard As It Does Capitalism",
+                "authorName": "Steven Aquino",
+                "updatedTimestamp": 1719356961601,
+                "authorType": "Contributor",
+                "date": 1719356961601,
+                "channel": "channel_74",
+                "section": "section_1162",
+                "image": "https://specials-images.forbesimg.com/imageserve/667b4a640759846eb8142e47/960x0.jpg",
+                "description": "In doing my journalistic duty, I’ve completed Apple’s questionnaire twice: the first time, the company suggested a 16-inch MacBook Pro while the second time they proffered a Mac Studio—both machines obviously running Apple silicon",
+                "authorURL": "https://www.forbes.com/sites/stevenaquino",
+                "authorNaturalId": "blogAuthorId/blog/author/5000744"
+            }
+        ],
+        "channels": [
+            {
+                "name": "Money",
+                "id": "channel_72",
+                "url": "https://forbes.com/money"
+            },
+            {
+                "name": "Leadership",
+                "id": "channel_6",
+                "url": "https://forbes.com/leadership"
+            },
+            {
+                "name": "Innovation",
+                "id": "channel_74",
+                "url": "https://forbes.com/innovation"
+            },
+            {
+                "name": "Forbes Vetted",
+                "id": "channel_94",
+                "url": "https://forbes.com/vetted"
+            }
+        ],
+        "authors": [
+            {
+                "name": "David G.W. Birch",
+                "naturalId": "blogAuthorId/blog/author/5001068",
+                "bio": "David Birch is a London-based advisor on digital financial services.",
+                "images": "https://specials-images.forbesimg.com/imageserve/603e63a2af14d6706871a85d/40x0.jpg?cropX1=0\u0026cropX2=1080\u0026cropY1=0\u0026cropY2=1080",
+                "authorSlug": "davidbirch",
+                "url": "https://www.forbes.com/sites/davidbirch/",
+                "type": "Contributor"
+            },
+            {
+                "name": "Steven Aquino",
+                "naturalId": "blogAuthorId/blog/author/5000744",
+                "bio": "Steven covers accessibility and assistive technologies. ",
+                "images": "https://specials-images.forbesimg.com/imageserve/6206af4967588ac2b8ad2469/40x0.jpg?cropX1=108\u0026cropX2=2254\u0026cropY1=138\u0026cropY2=2285",
+                "authorSlug": "stevenaquino",
+                "url": "https://www.forbes.com/sites/stevenaquino/",
+                "type": "Contributor"
+            },
+            {
+                "name": "Dave Johnson",
+                "naturalId": "blogAuthorId/blog/author/5000663",
+                "bio": "I've tested and reviewed tech, pet, fitness and home gear for decades.",
+                "images": "https://specials-images.forbesimg.com/imageserve/60dcbe475e6a1a60951b5c65/40x0.jpg?cropX1=0\u0026cropX2=1080\u0026cropY1=0\u0026cropY2=1080",
+                "authorSlug": "davejohnson",
+                "url": "https://www.forbes.com/sites/forbes-personal-shopper/people/davejohnson/",
+                "type": "Forbes Staff"
+            },
+            {
+                "name": "Dev Patnaik",
+                "naturalId": "blogAuthorId/blog/author/5011066",
+                "bio": "Dev Patnaik is CEO of future-focused strategy firm Jump Associates.",
+                "images": "https://specials-images.forbesimg.com/imageserve/63d97b11daacff755110cf78/136x0.jpg?cropX1=0\u0026cropX2=300\u0026cropY1=0\u0026cropY2=300",
+                "authorSlug": "devpatnaik",
+                "url": "https://www.forbes.com/sites/devpatnaik/",
+                "type": "Contributor"
+            },
+            {
+                "name": "Bianca Alvarez",
+                "naturalId": "blogAuthorId/blog/author/7242940",
+                "bio": "I've been covering the best deals and sales for over two years. ",
+                "images": "https://specials-images.forbesimg.com/imageserve/6813c44b918a4e50a48e9ba6/136x0.jpg?cropX1=0\u0026cropX2=2624\u0026cropY1=649\u0026cropY2=3273",
+                "authorSlug": "bianca-alvarez",
+                "url": "https://www.forbes.com/sites/forbes-personal-shopper/people/biancaalvarez/",
+                "type": "Forbes Staff"
+            },
+            {
+                "name": "Kate O'Flaherty",
+                "naturalId": "blogAuthorId/blog/author/3337005",
+                "bio": "Kate O’Flaherty is a cybersecurity and privacy journalist. ",
+                "images": "https://specials-images.forbesimg.com/imageserve/676d25f39f74bb5268c51310/136x0.jpg?cropX1=292\u0026cropX2=2316\u0026cropY1=554\u0026cropY2=2577",
+                "authorSlug": "kateoflahertyuk",
+                "url": "https://www.forbes.com/sites/kateoflahertyuk/",
+                "type": "Contributor"
+            },
+            {
+                "name": "David Phelan",
+                "naturalId": "blogAuthorId/blog/author/2793518",
+                "bio": "I write about lifestyle tech",
+                "images": "https://specials-images.forbesimg.com/imageserve/60405eee53225e1960d30b0e/40x0.jpg?cropX1=0\u0026cropX2=1080\u0026cropY1=0\u0026cropY2=1080",
+                "authorSlug": "appleunboxed",
+                "url": "https://www.forbes.com/sites/appleunboxed/",
+                "type": "Contributor"
+            },
+            {
+                "name": "Zak Doffman",
+                "naturalId": "blogAuthorId/blog/author/3339159",
+                "bio": "Zak Doffman writes about security, surveillance and privacy.",
+                "images": "https://secure.gravatar.com/avatar/9e81c73adca937778db3039d8ba72b45?s=136\u0026d=mm\u0026r=g",
+                "authorSlug": "zakdoffman",
+                "url": "https://www.forbes.com/sites/zakdoffman/",
+                "type": "Contributor"
+            },
+            {
+                "name": "Ewan Spence",
+                "naturalId": "blogAuthorId/blog/author/141523",
+                "bio": "Ewan Spence covers the digital worlds of mobile technology.",
+                "images": "https://secure.gravatar.com/avatar/19f8e58dff01f0c4b3b85cd25d0f7e8b?s=136\u0026d=mm\u0026r=g",
+                "authorSlug": "ewanspence",
+                "url": "https://www.forbes.com/sites/ewanspence/",
+                "type": "Contributor"
+            },
+            {
+                "name": "Anshel Sag",
+                "naturalId": "blogAuthorId/blog/author/5000300",
+                "bio": "Anshel Sag is an industry analyst covering XR, 5G, mobile and PCs.",
+                "images": "https://specials-images.forbesimg.com/imageserve/672b9f9b8facee5305b26326/136x0.png?cropX1=0\u0026cropX2=250\u0026cropY1=0\u0026cropY2=250",
+                "authorSlug": "anshel-sag",
+                "url": "https://www.forbes.com/sites/moorinsights/people/anshelsag/",
+                "type": "Contributor"
+            },
+            {
+                "name": "Prakhar Khanna",
+                "naturalId": "blogAuthorId/blog/author/5010736",
+                "bio": "Prakhar Khanna covers the consumer tech beat for Forbes.",
+                "images": "https://specials-images.forbesimg.com/imageserve/6591343b41daa122ae41e8db/136x0.jpg?cropX1=191\u0026cropX2=2076\u0026cropY1=624\u0026cropY2=2509",
+                "authorSlug": "prakharkhanna",
+                "url": "https://www.forbes.com/sites/prakharkhanna/",
+                "type": "Contributor"
+            },
+            {
+                "name": "Roomy Khan",
+                "naturalId": "blogAuthorId/blog/author/2722645",
+                "bio": "I consult on marketing strategy, content creation, and messaging.",
+                "images": "https://secure.gravatar.com/avatar/f96056eadf9c8df1b780b67f5535c703?s=136\u0026d=mm\u0026r=g",
+                "authorSlug": "roomykhan",
+                "url": "https://www.forbes.com/sites/roomykhan/",
+                "type": "Contributor"
+            }
+        ],
+        "entities": {
+            "org": {},
+            "per": {},
+            "asset": {
+                "name": "Apple",
+                "symbol": "AAPL",
+                "uri": "http://onforb.es/NirxVM",
+                "price": "202.38",
+                "percentChangeFromPreviousClose": "-2.50",
+                "changeFromPreviousClose": "-5.19",
+                "image": "specials-images.forbesimg.com/imageserve/5c13d14731358e5b4339c564/416x416.jpg?background=000000\u0026cropX1=0\u0026cropX2=416\u0026cropY1=0\u0026cropY2=416",
+                "industry": "Semiconductors, Electronics, Electrical Engineering",
+                "city": "Cupertino",
+                "state": "California",
+                "country": "United States",
+                "description": "Apple, Inc. engages in the design, manufacture, and sale of smartphones, personal computers, tablets, wearables and accessories, and other variety of related services. It operates through the following geographical segments: Americas, Europe, Greater China, Japan, and Rest of Asia Pacific. The Americas segment includes North and South America. The Europe segment consists of European countries, as well as India, the Middle East, and Africa. The Greater China segment comprises of China, Hong Kong, and Taiwan. The Rest of Asia Pacific segment includes Australia and Asian countries. Its products and services include iPhone, Mac, iPad, AirPods, Apple TV, Apple Watch, Beats products, Apple Care, iCloud, digital content stores, streaming, and licensing services. The company was founded by Steven Paul Jobs, Ronald Gerald Wayne, and Stephen G. Wozniak on April 1, 1976 and is headquartered in Cupertino, CA.",
+                "naturalId": "fred/company/280"
+            }
+        },
+        "images": [
+            {
+                "imageURL": "https://specials-images.forbesimg.com/imageserve/6870ffa71d8f7aeeb2b232fc/960x0.jpg",
+                "articleURL": "http://www.forbes.com/sites/forbes-personal-shopper/2025/07/11/best-prime-day-apple-deals/"
+            },
+            {
+                "imageURL": "https://specials-images.forbesimg.com/imageserve/66edada0f4e1bdd553c769f6/960x0.jpg",
+                "articleURL": "http://www.forbes.com/sites/ewanspence/2025/08/01/apple-news-headlines-iphone-17-price-iphone-17-pro-specs-ipados-macbook/"
+            },
+            {
+                "imageURL": "https://specials-images.forbesimg.com/imageserve/67f2439e4870952735d317f2/960x0.jpg",
+                "articleURL": "http://www.forbes.com/sites/prakharkhanna/2025/07/30/apple-adds-human-touch-to-online-shopping-in-india-with-specialist-over-video/"
+            },
+            {
+                "imageURL": "https://specials-images.forbesimg.com/imageserve/671bb9730e85ba33171c6420/960x0.jpg",
+                "articleURL": "http://www.forbes.com/sites/kateoflahertyuk/2025/07/14/ios-26-which-iphones-can-run-apples-new-software/"
+            },
+            {
+                "imageURL": "https://specials-images.forbesimg.com/imageserve/67aa7c4a3506b13e7961efe4/960x0.jpg",
+                "articleURL": "http://www.forbes.com/sites/davidphelan/2025/07/14/apple-announces-new-savings-on-all-iphones-ipads-and-more-here-in-days-iphone-16-pro-max/"
+            },
+            {
+                "imageURL": "https://specials-images.forbesimg.com/imageserve/66edada0f4e1bdd553c769f6/960x0.jpg",
+                "articleURL": "http://www.forbes.com/sites/ewanspence/2025/07/11/apple-news-headlines-iphone-17-pro-iphone-fold-macbook-pro-ios-26-slow-horses/"
+            },
+            {
+                "imageURL": "https://specials-images.forbesimg.com/imageserve/686c48b0f7fd2898a9ece5c0/960x0.jpg",
+                "articleURL": "http://www.forbes.com/sites/moorinsights/2025/07/07/spatial-computing-takes-the-lead-for-apple-at-wwdc-25/"
+            },
+            {
+                "imageURL": "https://specials-images.forbesimg.com/imageserve/68719736b2f54667c4764c6d/960x0.jpg",
+                "articleURL": "http://www.forbes.com/sites/forbes-personal-shopper/2025/07/11/prime-day-apple-watch-deals/"
+            },
+            {
+                "imageURL": "https://specials-images.forbesimg.com/imageserve/64a03b72077ae0326b09d953/960x0.jpg",
+                "articleURL": "http://www.forbes.com/sites/ewanspence/2025/07/13/apple-macbook-pro-macbook-air-apple-silicon-m5-ipad-pro-new-macbook-pro-delayed/"
+            },
+            {
+                "imageURL": "https://specials-images.forbesimg.com/imageserve/67bc547271582650e6ff9b66/960x0.jpg?cropX1=296\u0026cropX2=2237\u0026cropY1=320\u0026cropY2=1411",
+                "articleURL": "http://www.forbes.com/sites/zakdoffman/2025/07/18/ios-26-apples-iphone-upgrade-may-be-bad-news-for-google/"
+            },
+            {
+                "imageURL": "https://specials-images.forbesimg.com/imageserve/68882c335d3a5031006a70c1/960x0.jpg",
+                "articleURL": "http://www.forbes.com/sites/devpatnaik/2025/07/28/apples-ai-about-face-isnt-a-failure-its-a-lesson-in-how-to-innovate/"
+            },
+            {
+                "imageURL": "https://specials-images.forbesimg.com/imageserve/63e41d3eb8be401e84afab15/960x0.jpg",
+                "articleURL": "http://www.forbes.com/sites/ewanspence/2025/07/03/apple-news-headlines-iphone-17-display-iphone-fold-macbook-pro-m5-beats-airpods-sleep/"
+            },
+            {
+                "imageURL": "https://specials-images.forbesimg.com/imageserve/684c67d223b767a549e8bd69/960x0.jpg",
+                "articleURL": "http://www.forbes.com/sites/ewanspence/2025/06/13/apple-news-headlines-wwdc-iphone-ios-macos-ipad-pro-ipados-finder/"
+            },
+            {
+                "imageURL": "https://specials-images.forbesimg.com/imageserve/68506870d577423e572ea93b/960x0.jpg",
+                "articleURL": "http://www.forbes.com/sites/davidphelan/2025/06/16/ios-26-new-release-apple-quietly-delivers-unprecedented-iphone-update/"
+            },
+            {
+                "imageURL": "https://specials-images.forbesimg.com/imageserve/688858dc4e1e709b2ac1c008/960x0.jpg?cropX1=319\u0026cropX2=1817\u0026cropY1=1059\u0026cropY2=1903",
+                "articleURL": "http://www.forbes.com/sites/zakdoffman/2025/07/29/apples-aggressive-iphone-update-has-profound-implications/"
+            },
+            {
+                "imageURL": "https://specials-images.forbesimg.com/imageserve/67e2b54b96f4cb2606aecc7c/960x0.jpg",
+                "articleURL": "http://www.forbes.com/sites/davidphelan/2025/06/23/apple-store-makes-unusual-new-free-offer-worth-up-to-199/"
+            },
+            {
+                "imageURL": "https://specials-images.forbesimg.com/imageserve/688a6ee7d36afdd618a985b6/960x0.jpg",
+                "articleURL": "http://www.forbes.com/sites/davidphelan/2025/07/30/apple-ios-186-new-iphone-software-should-you-upgrade/"
+            },
+            {
+                "imageURL": "https://specials-images.forbesimg.com/imageserve/686e7712e78f8292e8cffa9f/960x0.jpg",
+                "articleURL": "http://www.forbes.com/sites/davidphelan/2025/07/09/major-new-iphone-update-means-calls-and-imessage-will-never-be-the-same-again/"
+            },
+            {
+                "imageURL": "https://specials-images.forbesimg.com/imageserve/672ea7e95d2d39f9f0ab6ed2/960x0.jpg",
+                "articleURL": "http://www.forbes.com/sites/ewanspence/2025/07/25/apple-news-headlines-iphone-17-design-iphone-fold-display-ios-26-macbook-pro-mls/"
+            },
+            {
+                "imageURL": "https://specials-images.forbesimg.com/imageserve/635e8670c5f85ac7a1876e01/960x0.jpg",
+                "articleURL": "http://www.forbes.com/sites/ewanspence/2025/06/15/apple-macbook-air-discount-apple-silicon-m4-apple-store-new-macbook-air/"
+            },
+            {
+                "imageURL": "https://specials-images.forbesimg.com/imageserve/67030288fb071bcbafdc4341/960x0.jpg",
+                "articleURL": "http://www.forbes.com/sites/ewanspence/2025/06/22/apple-news-headlines-iphone-17-pro-ios-26-ipados-multitasking-macbook-pro-upgrade/"
+            },
+            {
+                "imageURL": "https://specials-images.forbesimg.com/imageserve/68666f41e816089db3a61f8c/960x0.jpg",
+                "articleURL": "http://www.forbes.com/sites/roomykhan/2025/07/03/apples-big-ai-bet-could-perplexity-be-a-game-changer/"
+            },
+            {
+                "imageURL": "https://specials-images.forbesimg.com/imageserve/66bd61da09f2a5ae03bc6d4f/960x0.jpg?cropX1=0\u0026cropX2=3000\u0026cropY1=220\u0026cropY2=1907",
+                "articleURL": "http://www.forbes.com/sites/davidbirch/2024/08/14/apple-opens-up-this-is-huge/"
+            },
+            {
+                "imageURL": "https://specials-images.forbesimg.com/imageserve/6809f4ccb7425fac843d5baa/960x0.jpg?cropX1=196\u0026cropX2=1898\u0026cropY1=338\u0026cropY2=1294",
+                "articleURL": "http://www.forbes.com/sites/zakdoffman/2025/07/18/apple-warning-do-not-call-this-number-on-your-iphone/"
+            },
+            {
+                "imageURL": "https://specials-images.forbesimg.com/imageserve/667b4a640759846eb8142e47/960x0.jpg",
+                "articleURL": "http://www.forbes.com/sites/stevenaquino/2024/06/25/apples-help-me-choose-mac-buying-tool-drives-accessibility-as-hard-as-it-does-capitalism/"
+            }
+        ]
+    },
+    "success": true
+}

@@ -1,0 +1,164 @@
+网站链接：
+https://www.ft.com/search?q=apple&page=1&sort=relevance
+已知参数解释：
+q：传入的关键词，例如apple
+page: 第几页，例如1，已知一页含有25条新闻
+除了以上两个参数可修改外，请保持其余参数不变
+本平台资料提供：
+request_headers.txt：包含请求头信息
+response_headers.txt：包含响应头信息
+response_example.html：包含响应的完整html页面，如果你要查看完整数据部分，请直接跳转到2500行开始查看，否则请你直接阅读下面的一条数据
+特别注意：本平台必须使用selenium模拟浏览器，执行javascript才能获取到完整数据！
+待提取的一条数据结构样例：
+                      <div class="search-item">
+                        <div
+                          class="search-item__teaser"
+                          data-trackable="search-item-teaser"
+                          data-trackable-context-results_index="1"
+                          data-trackable-context-content_id="12ac8b9a-9e77-431e-8b4b-9b19eb24d7b3"
+                        >
+                          <div
+                            class="o-teaser o-teaser--article o-teaser--small o-teaser--has-image js-teaser"
+                            data-id="12ac8b9a-9e77-431e-8b4b-9b19eb24d7b3"
+                          >
+                            <div class="o-teaser__content">
+                              <div class="o-teaser__meta">
+                                <a
+                                  class="o-teaser__tag"
+                                  data-trackable="teaser-tag"
+                                  data-trackable-context-story-link="teaser-tag"
+                                  href="/stream/a39a4558-f562-4dca-8774-000246e6eebe"
+                                  aria-label="Category: Apple Inc"
+                                  >Apple Inc</a
+                                >
+                              </div>
+                              <div class="o-teaser__heading">
+                                <a
+                                  href="https://www.ft.com/content/12ac8b9a-9e77-431e-8b4b-9b19eb24d7b3"
+                                  data-trackable="heading-link"
+                                  data-trackable-context-story-link="heading-link"
+                                  class="js-teaser-heading-link"
+                                  >Apple posts strong earnings but tariff fears
+                                  spook investors</a
+                                >
+                              </div>
+                              <p class="o-teaser__standfirst">
+                                <a
+                                  href="https://www.ft.com/content/12ac8b9a-9e77-431e-8b4b-9b19eb24d7b3"
+                                  data-trackable="standfirst-link"
+                                  data-trackable-context-story-link="standfirst-link"
+                                  tabindex="-1"
+                                  class="js-teaser-standfirst-link"
+                                  >Share price muted despite surge in iPhone
+                                  sales driving record revenue</a
+                                >
+                              </p>
+                              <div class="o-teaser__timestamp">
+                                <time
+                                  class="o-teaser__timestamp-date"
+                                  datetime="2025-07-31T23:33:41+0000"
+                                  >July 31, 2025</time
+                                >
+                              </div>
+                              <div class="o-teaser__action">
+                                <div>
+                                  <form
+                                    class="n-myft-ui n-myft-ui--save"
+                                    method="GET"
+                                    data-content-id="12ac8b9a-9e77-431e-8b4b-9b19eb24d7b3"
+                                    data-myft-ui="saved"
+                                    action="/myft/save/12ac8b9a-9e77-431e-8b4b-9b19eb24d7b3"
+                                    data-js-action="/__myft/api/core/saved/content/12ac8b9a-9e77-431e-8b4b-9b19eb24d7b3?method=put"
+                                    data-myft-ui-save-config=""
+                                  >
+                                    <input
+                                      data-myft-csrf-token
+                                      value=""
+                                      type="hidden"
+                                      name="token"
+                                    />
+                                    <div
+                                      class="n-myft-ui__announcement o3-visually-hidden"
+                                      aria-live="assertive"
+                                      data-pressed-text="Article saved in My FT."
+                                      data-unpressed-text="Removed article from My FT."
+                                    ></div>
+                                    <button
+                                      type="submit"
+                                      class="n-myft-ui__save-button-with-icon"
+                                      data-trackable="save-for-later"
+                                      title="Save Apple posts strong earnings but tariff fears spook investors to myFT for later"
+                                      aria-label="Save Apple posts strong earnings but tariff fears spook investors to myFT for later"
+                                      data-alternate-label="Apple posts strong earnings but tariff fears spook investors is Saved to myFT"
+                                      aria-pressed="false"
+                                      data-text-variant="save-button-with-icon-copy"
+                                      data-alternate-text="Saved&nbsp;"
+                                      data-content-id="12ac8b9a-9e77-431e-8b4b-9b19eb24d7b3"
+                                    >
+                                      <span
+                                        class="save-button-with-icon-copy"
+                                        data-variant-label
+                                        >Save
+                                      </span>
+                                    </button>
+                                  </form>
+                                </div>
+                              </div>
+                            </div>
+                            <div
+                              class="o-teaser__image-container js-teaser-image-container"
+                            >
+                              <a
+                                href="https://www.ft.com/content/12ac8b9a-9e77-431e-8b4b-9b19eb24d7b3"
+                                data-trackable="image-link"
+                                data-trackable-context-story-link="image-link"
+                                tabindex="-1"
+                                aria-hidden="true"
+                              >
+                                <div
+                                  class="o-teaser__image-placeholder"
+                                  style="aspect-ratio: 2290/1288"
+                                >
+                                  <img
+                                    class="o-teaser__image"
+                                    src="https://www.ft.com/__origami/service/image/v2/images/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F74a4cd90-a0b3-4f25-9a2f-2cb09046cd81.jpg?source=next&amp;fit=scale-down&amp;dpr=2&amp;width=240"
+                                    alt="A person walks past an Apple store in New York City"
+                                  />
+                                </div>
+                              </a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </li>
+                    <li
+                      class="search-results__list-item"
+                      data-trackable="item-2"
+                    >
+这条新闻提取后的数据结构样式和顺序：
+{
+    "platform": "Financial_Times",
+    "type": "main_post",
+    "title": "Apple posts strong earnings but tariff fears spook investors",
+    "summary": "Share price muted despite surge in iPhone sales driving record revenue",
+    "content": "",
+    "likes_count": 0,
+    "comments_count": 0,
+    "reposts_count": 0,
+    "post_time": 2025-07-31 23:33:41,
+    "url": "https://www.ft.com/content/12ac8b9a-9e77-431e-8b4b-9b19eb24d7b3",
+    "created_at": "yyyy-mm-dd hh:mm:ss"
+}
+条目解释，对应关系和定位信息：
+title和url: 位于<div class="o-teaser__heading">中
+summary: 位于<p class="o-teaser__standfirst">中
+post_time:位于<div class="o-teaser__timestamp">的datetime中,但是需要转换成yyyy-mm-dd hh:mm:ss格式
+created_at：创建这条信息的时间，格式为yyyy-mm-dd hh:mm:ss，请根据当前系统时间填写。
+保存文件：
+只输出一个含有该关键词的全部新闻的json
+命名Financial_Times_keyword_num_time.json
+keyword：传入的关键词
+time：创建该文件的时间，格式为yyyy-mm-dd hh:mm:ss，请根据当前系统时间填写。
+num：实际爬取的条数
+保存路径：到当前目录的data文件夹的对应关键词的文件夹下
+性能统计：输出平均每条新闻的爬取时间，总时间，以及总共爬取了多少条新闻

@@ -1,0 +1,40 @@
+alt-svc
+h3=":443"; ma=86400
+cache-control
+public,must-revalidate,max-age=300,s-maxage=0
+cf-cache-status
+DYNAMIC
+cf-ray
+968647882bbee2ee-HKG
+content-encoding
+br
+content-type
+text/html; charset=utf-8
+date
+Fri, 01 Aug 2025 15:13:26 GMT
+server
+cloudflare
+server-timing
+cfCacheStatus;desc="DYNAMIC"
+server-timing
+cfOrigin;dur=0,cfEdge;dur=826
+set-cookie
+blaize_session=34d1eec9-5fb8-4da8-acaa-f2e6c75a7301; Max-Age=31536000; Domain=economist.com; Path=/; Secure; SameSite=Lax
+set-cookie
+wall_session=34d1eec9-5fb8-4da8-acaa-f2e6c75a7301; Max-Age=31536000; Domain=economist.com; Path=/; Secure; SameSite=Lax
+vary
+accept-encoding
+via
+1.1 8423055724d780dc37ee5768e6d73374.cloudfront.net (CloudFront)
+x-amz-cf-id
+NYmhdiwbLHdgoF5zSfzhcArlbZDinFDr0cbvROUbqCVvZV9W0eDLvA==
+x-amz-cf-pop
+HKG62-C1
+x-cache
+Miss from cloudfront
+x-economist-features
+SF_SIGNPOSTING,SOURCEPOINT,REGISTRANT_ONBOARDING,TOPIC_PAGE,ARTICLE_TAGS,GROUP_SUBSCRIBER_WELCOME_MODAL,GROUP_ONE_TIME_COOKIE_BANNER,SEARCH_PROXY_API,ZEPHR_ACQUISITION_BANNERS,LOAD_SOURCEPOINT_SCRIPTS_HIGHER,REDUCE_FETCH_TIMEOUT_TO_2S,RICH_TOPICS,CP2_CACHED_URL,B2B_PERSONALISED_RECOMMENDATIONS,AIRSHIP,ERROR_PAGE_MOST_READ,CAROUSEL_VIDEO_URL,ENTERPRISE_ONBOARDING_REMINDER,PREFER_ACTOR_NARRATION,SUBSCRIBER_EVENTS_CAROUSEL,ARTICLE_AI_SUMMARY,AMPLITUDE_CODE_EXPERIMENTS,AMPLITUDE_SCRIPT_EXPERIMENTS,NEW_ARTICLE_GIFTING
+x-economist-worker
+gateway-worker
+x-robots-tag
+noarchive

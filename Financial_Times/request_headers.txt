@@ -1,0 +1,42 @@
+:authority
+www.ft.com
+:method
+GET
+:path
+/search?q=apple&page=1&sort=relevance
+:scheme
+https
+accept
+text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+accept-encoding
+gzip, deflate, br, zstd
+accept-language
+zh-CN,zh;q=0.9,en-US;q=0.8,en-GB;q=0.7,en;q=0.6
+cache-control
+max-age=0
+cookie
+FTAllocation=08ac63d8-0546-4da1-81a7-61a23c76c712; FTClientSessionId=5ad4910a-709a-4ead-a5ea-35d182392301; spoor-id=5ad4910a-709a-4ead-a5ea-35d182392301; __exponea_etc__=2f0b4a71-63f1-4dbc-8d79-075317e09e4e; __exponea_time2__=-0.24633002281188965; consentUUID=108cfd1b-c1b6-46a8-a221-6fdc33f0194a_46; consentDate=2025-07-28T07:06:32.115Z; usnatUUID=642c7d64-fa54-4ea9-b7ef-1061b672d487; FTConsent=marketingBypost%3Aoff%2CmarketingByemail%3Aoff%2CmarketingByphonecall%3Aoff%2CmarketingByfax%3Aoff%2CmarketingBysms%3Aoff%2CenhancementBypost%3Aoff%2CenhancementByemail%3Aoff%2CenhancementByphonecall%3Aoff%2CenhancementByfax%3Aoff%2CenhancementBysms%3Aoff%2CbehaviouraladsOnsite%3Aon%2CdemographicadsOnsite%3Aon%2CrecommendedcontentOnsite%3Aon%2CprogrammaticadsOnsite%3Aon%2CcookiesOnsite%3Aon%2CcookiesUseraccept%3Aon%2CmembergetmemberByemail%3Aoff%2CpermutiveadsOnsite%3Aon%2CpersonalisedmarketingOnsite%3Aon; FTCookieConsentGDPR=true; _gcl_au=1.1.1303686290.1753686423; zit.data.toexclude=0; ravelinDeviceId=rjs-35ef3f62-6662-4eb6-8655-e9de7b7eb39d; _ga=GA1.1.1712788299.1753860833; _ga_SMRZ6CM2CM=GS2.1.s1753870142$o2$g0$t1753870142$j60$l0$h0; _uetsid=ad3555906eac11f0945fcfcd5d99a73e; _uetvid=ad356c806eac11f08658a5576e5f079e; additionalInArticleSignupLanded=d838a139-3f46-4570-b84f-a88dbb451ca5; _sxh=1732,1734,; _sanba=0; _sxo={"R":1,"tP":3,"tM":2,"sP":2,"sM":0,"dP":5,"dM":0,"dS":1,"tS":2,"cPs":1,"lPs":[0,80,70,1,1],"sSr":2,"sWids":[],"wN":0,"cdT":-3988207,"F":2,"RF":1,"w":0,"SFreq":3,"last_wid":0,"bid":1036,"accNo":"","clientId":"","isEmailAud":0,"isPanelAud":0,"hDW":0,"isRegAud":0,"isExAud":0,"isDropoff":0,"devT":0,"exPW":0,"Nba":-1,"userName":"","dataLayer":"","localSt":"","emailId":"","emailTag":"","subTag":"","lVd":"2025-8-1","oS":"5ad4910a-709a-4ead-a5ea-35d182392301","cPu":"https://www.ft.com/content/12ac8b9a-9e77-431e-8b4b-9b19eb24d7b3","pspv":1,"pslv":3257,"pssSr":70,"pswN":0,"psdS":0,"pscdT":0,"RP":0,"TPrice":0,"ML":"","isReCaptchaOn":false,"reCaptchaSiteKey":"","reCaptchaSecretKey":"","extRefer":"","dM2":0,"tM2":0,"sM2":0,"RA":2,"ToBlock":-1,"CC":null,"groupName":null}; OriginalReferer=None; FtComEntryPoint=/search?page=1&q=apple&sort=relevance; _fs_ch_cp_79UUvfpJ5mWYtLQv=ATcWor_7y-xlPBKYPg8kb7rM0p9gfbL2wRQO-nZ0uuqbJ_1LfWBLFsZAHjnz_nbT5Mf7RCLL7eEztVApQm4lVVNSnHdcfBrYw8c3NoaXA9dSzeiZQBMxZCFAxN4r-0F-9RTGJnYSYGhnzwG5m601t9c_zibaBS2yCiA7qGZj_nkRZ-aeqZ_1Nh1uHrXnj7D8SrIv03NHuf4Sgksk1gKKWHJTCqHMVGpjhAm50eXOShg0Cg==; _rdt_uuid=1753686424475.84252b82-6e97-450c-8677-c54b59f429c4; _fs_cd_cp_pRdRgnTnF68pCV2F=Aa6wyzee486NWlrQSXGIY04VctR1IaZ40uIoiB5odTUU6m_Nlx4lJkcAQgny6ajV9rlxQrNOvUADKixN2YPC-r7xX_5sVrQ0obMkb76fdP0KHdWJclyFgzRUtUDiM0bk2b10tf2xH-c7RrPKf2WwlKAF7wg=
+if-none-match
+W/"3096c-JvoOQlM99ED5U0iVVl3EKTpYmM0"
+priority
+u=0, i
+referer
+https://www.ft.com/search?q=apple&page=1&sort=relevance
+sec-ch-ua
+"Not)A;Brand";v="8", "Chromium";v="138", "Microsoft Edge";v="138"
+sec-ch-ua-mobile
+?0
+sec-ch-ua-platform
+"Windows"
+sec-fetch-dest
+document
+sec-fetch-mode
+navigate
+sec-fetch-site
+same-origin
+sec-fetch-user
+?1
+upgrade-insecure-requests
+1
+user-agent
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36 Edg/138.0.0.0

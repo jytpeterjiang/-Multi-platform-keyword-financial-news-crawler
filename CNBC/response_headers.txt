@@ -1,0 +1,20 @@
+access-control-allow-origin
+*
+cache-control
+private
+content-encoding
+gzip
+content-length
+5029
+content-type
+application/json; charset=utf-8
+date
+Sat, 02 Aug 2025 07:37:39 GMT
+server
+Microsoft-IIS/10.0
+vary
+Accept-Encoding
+x-aspnet-version
+4.0.30319
+x-powered-by
+ASP.NET

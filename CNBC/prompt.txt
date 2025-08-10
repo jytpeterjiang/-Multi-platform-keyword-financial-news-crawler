@@ -1,0 +1,71 @@
+网站API链接：
+https://api.queryly.com/cnbc/json.aspx?queryly_key=31a35d40a9a64ab3&query=apple&endindex=1&batchsize=10
+已知参数解释：
+query：传入的关键词，例如apple
+endindex: 第几页，例如1
+batchsize: 每页显示多少条数据，例如10，最小为1，最大为100
+除了以上三个参数可修改外，请保持其余参数不变
+本平台资料提供：
+request_headers.txt：包含请求头信息
+response_headers.txt：包含响应头信息
+response_example.json：包含响应的json数据
+待提取的一条数据结构样例：
+        {
+            "description": "Apple's AI strategy and investment was on the mind of analysts on an earnings call after the company reported third-quarter earnings that showed overall revenue grew by 10% year over year.While Apple ",
+            "cn:lastPubDate": "2025-07-31T19:36:37+0000",
+            "dateModified": "2025-07-31T19:36:37+0000",
+            "cn:dateline": "",
+            "cn:branding": "cnbc",
+            "section": "Technology",
+            "cn:type": "cnbcnewsstory",
+            "author": "Kif Leswing",
+            "cn:source": [],
+            "cn:subtype": "",
+            "duration": "",
+            "summary": "\"The way that we look at AI is that it's one of the most profound technologies of our lifetime\" Cook said. \"It will affect all devices in a significant way.\"",
+            "expires": "",
+            "cn:sectionSubType": [
+                "section"
+            ],
+            "cn:contentClassification": [],
+            "pubdateunix": 1754004989,
+            "_id": 900088,
+            "url": "https://www.cnbc.com/2025/07/31/tim-cook-apple-ai-acquisitions.html",
+            "@id": "108180109",
+            "datePublished": "2025-07-31T23:36:29+0000",
+            "cn:promoImage": "https://image.cnbcfm.com/api/v1/image/108169444-1752062115992-TY6Zq7gc.jpg?v=1752078684",
+            "cn:title": "Facing questions on AI strategy, Tim Cook says Apple is 'very open' to acquisitions",
+            "cn:keyword": "",
+            "cn:liveURL": "https://www.cnbc.com/2025/07/31/tim-cook-apple-ai-acquisitions.html",
+            "_pubDate": "8/1/2025 7:36:29 AM",
+            "_type": 0,
+            "_index": 3,
+            "brand": "cnbc"
+        },
+提取后的数据结构格式和顺序：
+{
+    "platform": "CNBC",
+    "type": "main_post",
+    "title": cn:title,
+    "summary": summary,
+    "content": discription,
+    "likes_count": 0,
+    "comments_count": 0,
+    "reposts_count": 0,
+    "post_time": yyyy-mm-dd hh:mm:ss,
+    "url": url,
+    "created_at": "yyyy-mm-dd hh:mm:ss"
+}
+条目对应关系和解释：
+title: cn:title
+post_time: datePublished,但是需要转换成yyyy-mm-dd hh:mm:ss格式
+url: url
+created_at：创建这条信息的时间，格式为yyyy-mm-dd hh:mm:ss，请根据当前系统时间填写。
+保存文件：
+只输出一个含有全部新闻的json
+命名为CNBC_keyword_num_time.json
+keyword：传入的关键词
+time：创建该文件的时间，格式为yyyy-mm-dd hh:mm:ss，请根据当前系统时间填写。
+num：实际爬取的条数
+保存路径：到当前目录的data文件夹的对应关键词的文件夹下
+性能统计：输出平均每条新闻的爬取时间，总时间，以及总共爬取了多少条新闻

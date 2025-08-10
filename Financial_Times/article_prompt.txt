@@ -1,0 +1,10 @@
+在获取到新闻的url后，模仿之前成功获取content的平台
+使用archive.is网站来绕开付费墙，网址和参数如下：
+https://archive.is/newest/{url}
+在获取每条新闻的url后，将{url}替换为该条新闻的url即可
+对构造好的url发送请求并对服务器返回的html进行解析并填充content字段，具体定位如下：
+它位于标签<script type="application/ld+json">中，但所有这个标签只有其中一个有articleBody条目
+你可以直接定位articleBody来获取
+格式为一长条完整文本，请获取并添加到content字段中。
+请你先单独调试好获取一篇文章完整内容的新功能，再添加进该平台的代码中测试，最后再整合到整个项目里，用户可以自选是否要爬取该平台新闻的完整内容
+一个示例url：https://www.ft.com/content/12ac8b9a-9e77-431e-8b4b-9b19eb24d7b3，请记住加上前缀！

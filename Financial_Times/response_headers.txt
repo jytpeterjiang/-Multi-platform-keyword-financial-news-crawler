@@ -1,0 +1,42 @@
+accept-ranges
+bytes
+cache-control
+max-age=60, must-revalidate
+content-encoding
+gzip
+content-length
+28794
+content-security-policy
+upgrade-insecure-requests; default-src https://*.ft.com https: ; font-src https://*.ft.com https: data: ; img-src https://*.ft.com https: data: ; media-src https://*.ft.com https: data: ; script-src 'unsafe-inline' 'unsafe-eval' https://*.ft.com https: ; style-src 'unsafe-inline' https://*.ft.com https: ; worker-src blob: ; connect-src https: wss://ft.coral.coralproject.net ; frame-ancestors https://*.ft.com https://*.chromatic.com ; report-uri https://csp-report.ft.com/33C06499-DBAB-4FCB-880F-75B0467895F5
+content-type
+text/html; charset=utf-8
+date
+Sat, 02 Aug 2025 07:48:42 GMT
+etag
+W/"3096c-TALXrEEJzLCIZyYddaBo3kamSV8"
+set-cookie
+OriginalReferer=None; Expires=Sat, 02 Aug 2025 08:18:42 GMT; Domain=.ft.com; Path=/
+set-cookie
+FtComEntryPoint=/search?page=1&q=apple&sort=relevance; Expires=Sat, 02 Aug 2025 08:18:42 GMT; Domain=.ft.com; Path=/
+set-cookie
+FTAllocation=08ac63d8-0546-4da1-81a7-61a23c76c712; Expires=Sun, 02 Aug 2026 07:48:42 GMT; Domain=.ft.com; Path=/
+set-cookie
+FTClientSessionId=5ad4910a-709a-4ead-a5ea-35d182392301; Expires=Sun, 06 Sep 2026 07:48:42 GMT; Domain=.ft.com; Path=/
+set-cookie
+spoor-id=5ad4910a-709a-4ead-a5ea-35d182392301; Expires=Sun, 02 Aug 2026 07:48:42 GMT; Domain=.ft.com; Path=/
+strict-transport-security
+max-age=63072000; includeSubDomains; preload
+vary
+ft-flags, ft-anonymous-user, ft-edition, et-app, FT-Site, Accept-Encoding, FT-Site
+x-content-type-options
+nosniff
+x-download-options
+noopen
+x-ratelimit-limit
+40
+x-ratelimit-remaining
+39
+x-ratelimit-reset
+1754120982
+x-xss-protection
+1; mode=block

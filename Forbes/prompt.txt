@@ -1,0 +1,51 @@
+网站链接：
+https://www.forbes.com/search/api-genai/genai-search/v2?question=apple
+参数解释：
+question：传入的关键词，例如apple
+你会直接获取到所有该关键词的搜索结果，不需要翻页或设置其它参数
+本平台资料提供：
+request_headers.txt：包含请求头信息
+response_headers.txt：包含响应头信息
+response_example.json：包含响应的json数据
+待提取的数据结构样例：
+            {
+                "url": "http://www.forbes.com/sites/forbes-personal-shopper/2025/07/11/best-prime-day-apple-deals/",
+                "naturalId": "blogAndPostId/blog/post/4983-62ce0913dbb40c0001366738",
+                "title": "30+ Best Prime Day Apple Deals—These All-Time Low Prices May End Tonight",
+                "authorName": "Bianca Alvarez",
+                "updatedTimestamp": 1752238768210,
+                "authorType": "Forbes Staff",
+                "date": 1752238768210,
+                "channel": "channel_94",
+                "image": "https://specials-images.forbesimg.com/imageserve/6870ffa71d8f7aeeb2b232fc/960x0.jpg",
+                "description": "We rounded up the best Prime Day Apple deals that are still live, including 24% off a MacBook Air and 32% off the AirPods Pro 2s. Shop now before Prime Day ends tonight.",
+                "authorURL": "https://www.forbes.com/sites/forbes-personal-shopper",
+                "authorNaturalId": "blogAuthorId/blog/author/7242940"
+            },
+提取后的数据结构格式：
+{
+    "platform": "forbes",
+    "type": "main_post",
+    "title": title,
+    "summary": description,
+    "content": "",
+    "likes_count": 0,
+    "comments_count": 0,
+    "reposts_count": 0,
+    "post_time": date,
+    "url": url,
+    "created_at": "yyyy-mm-dd hh:mm:ss"
+}
+条目对应关系及解释：
+title: title
+post_time: date,但是需要转换成yyyy-mm-dd hh:mm:ss格式
+url: url
+created_at：创建这条信息的时间，格式为yyyy-mm-dd hh:mm:ss，请根据当前系统时间填写。
+保存文件：
+只输出这一个含有全部新闻的json
+命名为forbes_keyword_num_time.json
+keyword：传入的关键词
+time：创建该文件的时间，格式为yyyy-mm-dd hh:mm:ss，请根据当前系统时间填写。
+num：实际爬取的条数
+保存路径：到当前目录的data文件夹的对应关键词的文件夹下
+性能统计：输出平均每条新闻的爬取时间，总时间，以及总共爬取了多少条新闻

@@ -1,0 +1,40 @@
+:authority
+www.bloomberg.com
+:method
+GET
+:path
+/markets2/api/search?query=apple&sort=relevance&page=1
+:scheme
+https
+accept
+text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+accept-encoding
+gzip, deflate, br, zstd
+accept-language
+zh-CN,zh;q=0.9,en-US;q=0.8,en-GB;q=0.7,en;q=0.6
+cache-control
+max-age=0
+cookie
+agent_id=01984fdc-257d-72a0-a306-1bfb887821a8; bbgconsentstring=req1fun1pad1; bdfpc=004.3433924020.1753686486681; gatehouse_id=01984fdc-2dd8-733c-8c0e-45b4354b2beb; geo_info=%7B%22countryCode%22%3A%22TW%22%2C%22country%22%3A%22TW%22%2C%22field_n%22%3A%22hf%22%2C%22trackingRegion%22%3A%22Asia%22%2C%22cacheExpiredTime%22%3A1754291286501%2C%22region%22%3A%22Asia%22%2C%22fieldN%22%3A%22hf%22%7D%7C1754291286501; __spdt=cc18cde16fe64798b69f8792f759d0b9; geo_info={%22country%22:%22TW%22%2C%22region%22:%22Asia%22%2C%22fieldN%22:%22hf%22}|1754291287107; usnatUUID=a94d2730-cca3-4200-8615-d98dc0b54556; _gcl_au=1.1.2002684625.1753686487; _ga=GA1.1.363835519.1753686487; _pxvid=9b01fea5-6b81-11f0-87cc-0d2dfb380e60; _scid=-qUQmVhXLK8bEPm0oVDu-wm63BmkYemJ; __stripe_mid=101b43d2-b67a-4098-b638-f685b186e576bb619d; professional-cookieConsent=new-relic|perimeterx-bot-detection|perimeterx-pixel|google-tag-manager|google-analytics|campaign-manager-360|search-ads-360|microsoft-clarity|optimizely|microsoft-advertising|display-video-360|eloqua|adwords|linkedin-insights; _ga_RPDTQSMHH5=GS2.1.s1753688693$o1$g1$t1753688758$j60$l0$h0; _ga_NNP7N7T2TG=GS2.1.s1753688697$o1$g1$t1753688758$j60$l0$h0; g_state={"i_l":0}; _sp_krux=true; consentUUID=3356d103-105f-494e-ae99-f8b8a6cfa078_46; consentDate=2025-07-31T08:48:06.839Z; session_id=68ef0c2b-eae8-4b2b-a11f-5c12151f0c9d; _session_id_backup=68ef0c2b-eae8-4b2b-a11f-5c12151f0c9d; session_key=60099358e4b246c984d323482605eb028c9027f9; _uetvid=5f5fde806ddf11f09036d9076aaa5d19; _scid_r=BSUQmVhXLK8bEPm0oVDu-wm63BmkYemJbEj7PA; exp_pref=APAC; __sppvid=41f8f73b-f669-4b0d-bde2-79292a4eece5; _rdt_uuid=1753686487605.02bd7cc3-258e-4c9f-b522-8e45c5b0d1ef; pxcts=2c95d64d-6f5a-11f0-b0b2-13154b30756e; _reg-csrf-token=2XmzT2r5-BEf2lOj-NQP0A-eMnawG-FFF1WU; _reg-csrf=s%3ALXudPqfG70ScQ9Cnwb4Bl8W1.Dg1OU1U23otZ3rlN8D5gD8jHWh7IbDa83LtVTZ5m%2FGw; _user-data=%7B%22status%22%3A%22anonymous%22%7D; _last-refresh=2025-8-2%204%3A35; _px2=eyJ1IjoiMmNhMmVjNjAtNmY1YS0xMWYwLTgzOTktZTlmY2FmNGJmN2JiIiwidiI6IjliMDFmZWE1LTZiODEtMTFmMC04N2NjLTBkMmRmYjM4MGU2MCIsInQiOjE1Mjk5NzEyMDAwMDAsImgiOiJhZTY1MDgzZDVjY2QwOTNjNDJlYTU2MTMzOWRmYTYyZDg2NDMwZmNlNzQ3OWE1NWQ5NmQzNGRiYWI2ZGY0MzQ5In0=; _ga_GQ1PBLXZCT=GS2.1.s1754109351$o9$g1$t1754110535$j44$l0$h0; country_code=TW; _pxhd=FIoU-CT1TWFCXUadINBimYSsPhbhzk4h33g/gvYy0eo9y7K3h4e/0Lbp8amQNcSSH7azyWy6y6aVhdEDPKntNw==:XbDW0Snnw1v1EOosSV-jZmpf48BwZufc536Hz4-afI5ohdMP3dlRWuLCMhRtRFnwR0b6F6seCDMm1G1tldKaKmWCHUbmGq1suvlkk67yqoQ=
+if-none-match
+W/"1963-LoRge7Ufu5vHdoE4gluYgD1J+po"
+priority
+u=0, i
+sec-ch-ua
+"Not)A;Brand";v="8", "Chromium";v="138", "Microsoft Edge";v="138"
+sec-ch-ua-mobile
+?0
+sec-ch-ua-platform
+"Windows"
+sec-fetch-dest
+document
+sec-fetch-mode
+navigate
+sec-fetch-site
+none
+sec-fetch-user
+?1
+upgrade-insecure-requests
+1
+user-agent
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36 Edg/138.0.0.0

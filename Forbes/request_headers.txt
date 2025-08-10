@@ -1,0 +1,38 @@
+:authority
+www.forbes.com
+:method
+GET
+:path
+/search/api-genai/genai-search/v2?question=apple
+:scheme
+https
+accept
+text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+accept-encoding
+gzip, deflate, br, zstd
+accept-language
+zh-CN,zh;q=0.9,en-US;q=0.8,en-GB;q=0.7,en;q=0.6
+cache-control
+max-age=0
+cookie
+client_id=0a98155c6f06c2fb6ed99c0c5d0068004ca; _ga=GA1.1.1388049572.1753686213; _gcl_au=1.1.1801230972.1753686213; blaize_session=67a79fc7-68f1-4046-9ebe-2722f74a14f1; blaize_tracking_id=97655723-2c37-41f5-bbd2-d7c1e837f7ea; usprivacy=1---; us_privacy=1---; _swb=09ad54e5-5091-4e9c-9cf6-400a65ee8f5d; _ketch_consent_v1_=eyJiZWhhdmlvcmFsX2FkdmVydGlzaW5nIjp7InN0YXR1cyI6ImdyYW50ZWQiLCJjYW5vbmljYWxQdXJwb3NlcyI6WyJiZWhhdmlvcmFsX2FkdmVydGlzaW5nIl19LCJhbmFseXRpY3MiOnsic3RhdHVzIjoiZ3JhbnRlZCIsImNhbm9uaWNhbFB1cnBvc2VzIjpbImFuYWx5dGljcyJdfSwiZnVuY3Rpb25hbCI6eyJzdGF0dXMiOiJncmFudGVkIiwiY2Fub25pY2FsUHVycG9zZXMiOlsicHJvZF9lbmhhbmNlbWVudCIsInBlcnNvbmFsaXphdGlvbiJdfSwicmVxdWlyZWQiOnsic3RhdHVzIjoiZ3JhbnRlZCIsImNhbm9uaWNhbFB1cnBvc2VzIjpbImVzc2VudGlhbF9zZXJ2aWNlcyJdfX0%3D; fbs-event-modal-shown=true; _forbes_exit_interstitial_timer=1753775622014; dailyWelcomeCookie=true; fbs-editorial-modal-shown=true; _swb_consent_=eyJjb2xsZWN0ZWRBdCI6MTc1NDA1MDU5NiwiZW52aXJvbm1lbnRDb2RlIjoicHJvZHVjdGlvbiIsImlkZW50aXRpZXMiOnsiX2dvb2dsZUFuYWx5dGljc0NsaWVudElEIjoiR0ExLjEuMTM4ODA0OTU3Mi4xNzUzNjg2MjEzIiwic3diX3dlYnNpdGVfc21hcnRfdGFnIjoiMDlhZDU0ZTUtNTA5MS00ZTljLTljZjYtNDAwYTY1ZWU4ZjVkIn0sImp1cmlzZGljdGlvbkNvZGUiOiJkZWZhdWx0IiwicHJvcGVydHlDb2RlIjoid2Vic2l0ZV9zbWFydF90YWciLCJwdXJwb3NlcyI6eyJhbmFseXRpY3MiOnsiYWxsb3dlZCI6InRydWUiLCJsZWdhbEJhc2lzQ29kZSI6ImxlZ2l0aW1hdGVpbnRlcmVzdCJ9LCJiZWhhdmlvcmFsX2FkdmVydGlzaW5nIjp7ImFsbG93ZWQiOiJ0cnVlIiwibGVnYWxCYXNpc0NvZGUiOiJsZWdpdGltYXRlaW50ZXJlc3QifSwiZnVuY3Rpb25hbCI6eyJhbGxvd2VkIjoidHJ1ZSIsImxlZ2FsQmFzaXNDb2RlIjoibGVnaXRpbWF0ZWludGVyZXN0In0sInJlcXVpcmVkIjp7ImFsbG93ZWQiOiJ0cnVlIiwibGVnYWxCYXNpc0NvZGUiOiJsZWdpdGltYXRlaW50ZXJlc3QifX19; _ga_DLD85VJ5QY=GS2.1.s1754050596$o10$g1$t1754050606$j51$l0$h0; AWSALB=eSNHV3ZyStopwjb30D13cQBtwCFVSvIKW3bWKEAO1QuXas4aJApFYm9+RpbhLlubfkltJkXiFHnJD0POHRHijQavlX3KoYo/LV2AIq5lt804Hko3CmvHeNXJXnIZ; AWSALBCORS=eSNHV3ZyStopwjb30D13cQBtwCFVSvIKW3bWKEAO1QuXas4aJApFYm9+RpbhLlubfkltJkXiFHnJD0POHRHijQavlX3KoYo/LV2AIq5lt804Hko3CmvHeNXJXnIZ; datadome=WPe63ixQ8dcykdq4KJvPv2GDX9pZXldN2~22oORlSOQZ9UMh3mvGT~PtcRa8RUYQl4DvQetw4rvAHnxNw1Bm29hdEgG75YfKEtRcDevGaq2cRFl5O37S1TlfUlRMLj5I
+priority
+u=0, i
+sec-ch-ua
+"Not)A;Brand";v="8", "Chromium";v="138", "Microsoft Edge";v="138"
+sec-ch-ua-mobile
+?0
+sec-ch-ua-platform
+"Windows"
+sec-fetch-dest
+document
+sec-fetch-mode
+navigate
+sec-fetch-site
+none
+sec-fetch-user
+?1
+upgrade-insecure-requests
+1
+user-agent
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36 Edg/138.0.0.0

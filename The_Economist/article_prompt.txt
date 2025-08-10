@@ -1,0 +1,11 @@
+在获取到新闻的url后，模仿之前成功获取content的平台
+使用archive.is网站来绕开付费墙，网址和参数如下：
+https://archive.is/newest/{url}
+在获取每条新闻的url后，将{url}替换为该条新闻的url即可
+对构造好的url发送请求并对服务器返回的html进行解析并填充content字段，我提供给你以下方法来查找：
+定位到标签<div style="color:rgb(13, 13, 13);font-family:EconomistSerif...">...</div>
+我没给你完整的标签，但只要找到含有style属性为"color:rgb(13, 13, 13);font-family:EconomistSerif..."的标签，就可以找到该段文字了
+你应该可以直接提取一整个标签的内容
+请获取每段文字后，为每段之间添加一个换行符，合成一长条文本，并填充到content字段中。
+请你先单独调试好获取一篇文章完整内容的新功能，再添加进该平台的代码中测试，最后再整合到整个项目里，用户可以自选是否要爬取该平台新闻的完整内容
+测试url：https://www.economist.com/business/2025/07/21/chinas-smartphone-champion-has-triumphed-where-apple-failed，请记住加上前缀！

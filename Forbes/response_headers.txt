@@ -1,0 +1,65 @@
+accept-ranges
+bytes
+access-control-allow-origin
+*
+alt-svc
+h3=":443";ma=86400,h3-29=":443";ma=86400,h3-27=":443";ma=86400
+content-encoding
+gzip
+content-security-policy
+upgrade-insecure-requests
+content-type
+application/json
+date
+Sat, 02 Aug 2025 07:50:53 GMT
+fastly-restarts
+1
+permissions-policy
+unload=()
+server
+rhino-core-shield
+set-cookie
+datadome=xTTalqkjajYfqoZICAKBdruZLq9F29on8gneHTr5Sj5NAwUyNLl1Wgd~b7JreiLqORSIRTROUDtf049GnIe3ZozxN9b9UGyWsa_RMciEK~~89eKpkMzlKQ2RaG8sSzef; Max-Age=31536000; Domain=.forbes.com; Path=/; Secure; SameSite=Lax
+state
+PASS
+strict-transport-security
+max-age=31536000; includeSubDomains; preload
+vary
+Accept-Encoding, x-malcolm, X-is-EU, X-is-CN, X-is-US-DPA, X-is-US, X-Device, x-backend, canary, X-Is-Ad-Light, is-vwo-enabled
+via
+1.1 google, 1.1 varnish
+x-cache
+MISS
+x-cache-hits
+0
+x-city-code
+tianjhong
+x-country-code
+TW
+x-datadome
+protected
+x-device
+pc
+x-envoy-upstream-service-time
+3119
+x-fastly-backend
+24YyrkkiTBhSwXWzJgvwW6--F_API_GENAI
+x-fastly-server-hint
+cacheable
+x-fastly-x-is-cn
+false
+x-fastly-x-is-us-dpa
+false
+x-fastlyttl
+900.000
+x-frame-options
+SAMEORIGIN
+x-postal-code
+520002
+x-region
+CHA
+x-served-by
+cache-nrt-rjtt7900024-NRT
+x-timer
+S1754121050.843186,VS0,VS0,VE3353
+

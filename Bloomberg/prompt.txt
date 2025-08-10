@@ -1,0 +1,50 @@
+网站链接：
+https://www.bloomberg.com/markets2/api/search?query=apple&sort=relevance&page=1
+已知参数解释：
+query：传入的关键词，例如apple
+page: 第几页，例如1，且已知每页固定10条新闻，你需要准备翻页来获取更多新闻
+除了以上两个参数可修改外，请保持其余参数不变
+本平台资料提供：
+request_headers.txt：包含请求头信息
+response_headers.txt：包含响应头信息
+response_example.json：包含响应的json数据
+待提取的一条数据结构样例：
+        {
+            "authors": "",
+            "eyebrow": "markets",
+            "headline": "Not Interested in Apple or Amazon: I/O Fund’s Kindig",
+            "publishedAt": "July 30, 2025",
+            "subtype": "Video",
+            "summary": "Lead Tech Analyst at I/O Fund Beth Kindig says she isn’t interested in Apple or Amazon as an AI investor. She explains where she does see potential and why she believes stocks like Arm and Meta are overvalued on “Bloomberg Tech.” (Source: Bloomberg)",
+            "thumbnail": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/icmbZfTaVwOs/v3/-1x-1.jpg",
+            "type": "Story",
+            "url": "https://www.bloomberg.com/news/videos/2025-07-30/not-interested-in-apple-or-amazon-i-o-fund-s-kindig-video",
+            "resourceId": "T08BHVGPFHQP00"
+        },
+提取后的数据结构格式和顺序：
+{
+    "platform": "Bloomberg",
+    "type": "main_post",
+    "title": headline,
+    "summary": summary,
+    "content": "",
+    "likes_count": 0,
+    "comments_count": 0,
+    "reposts_count": 0,
+    "post_time": yyyy-mm-dd,
+    "url": url,
+    "created_at": "yyyy-mm-dd hh:mm:ss"
+}
+各条目对应关系和解释：
+title: headline
+post_time: publishedAt,原有格式为Month day, year但是需要转换成yyyy-mm-dd格式，例如July 30, 2025需要转换成2025-07-30
+url: url
+created_at：创建这条信息的时间，格式为yyyy-mm-dd hh:mm:ss，请根据当前系统时间填写。
+文件保存及命名：
+只输出一个含有全部新闻的json
+命名为Bloomberg_keyword_num_time.json
+keyword：为传入的关键词
+time：创建该文件的时间，格式为yyyy-mm-dd hh:mm:ss，请根据当前系统时间填写。
+num：实际爬取的条数
+保存路径：保存到当前bloomberg的data文件夹的对应关键词的文件夹下
+性能统计：输出平均每条新闻的爬取时间，总时间，以及总共爬取了多少条新闻

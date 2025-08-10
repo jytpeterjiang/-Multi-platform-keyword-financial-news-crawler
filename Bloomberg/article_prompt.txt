@@ -1,0 +1,20 @@
+我们还需要获取每个新闻完整的内容来填充content字段
+我们使用archive.is网站来绕开付费墙，网址和参数如下：
+https://archive.is/newest/{url}
+在获取每条新闻的url后，将{url}替换为该条新闻的url即可
+例如我获取到一个新闻的完整url为：https://www.bloomberg.com/news/articles/2025-08-01/apple-ceo-tells-staff-ai-is-ours-to-grab-in-hourlong-pep-talk
+则你需要访问的完整目标网址为：
+https://archive.is/newest/https://www.bloomberg.com/news/articles/2025-08-01/apple-ceo-tells-staff-ai-is-ours-to-grab-in-hourlong-pep-talk
+我提供了一个访问该示例网址并保存完整html的python代码，采用selenium框架，位于article_selenium.py文件中
+你必须以我的示例代码为基础来修改或新增代码
+保存下来的完整html文件，位于article_selenium.html文件中，请不要阅读全部html文件来定位，我会告诉你如何找到目标元素
+你需要对服务器返回的html进行解析并填充content字段，具体定位如下
+首先找到标签：
+<div style="font-family:PublicoText, Georgia, Cambria, &quot;Times New Roman&quot;, Times, serif;font-feature-settings:normal;font-size:20px;font-stretch:100%;font-variant-ligatures:normal;column-gap:1px;display:block;line-height:30px;margin-block-end:24px;margin-block-start:20px;margin-bottom:24px;margin-inline-end:0px;margin-inline-start:0px;row-gap:1px;">
+每一段的文字都位于这个标签中，例如
+<div style="font-family:PublicoText, Georgia, Cambria, &quot;Times New Roman&quot;, Times, serif;font-feature-settings:normal;font-size:20px;font-stretch:100%;font-variant-ligatures:normal;column-gap:1px;display:block;line-height:30px;margin-block-end:24px;margin-block-start:20px;margin-bottom:24px;margin-inline-end:0px;margin-inline-start:0px;row-gap:1px;">Apple Inc. Chief Executive Officer Tim Cook, holding a rare all-hands meeting following earnings results, rallied employees around the company’s artificial intelligence prospects and an “amazing” pipeline of products. </div>
+那么该段落具体的文字就为：
+Apple Inc. Chief Executive Officer Tim Cook, holding a rare all-hands meeting following earnings results, rallied employees around the company’s artificial intelligence prospects and an “amazing” pipeline of products. 
+每段文字之间，你只需要添加两个换行符即可
+当你组合好所有段落时，将一整行塞入到json文件该条新闻的content条目即可，不要影响到其它条目，具体数据结构请参考prompt.txt
+请你先单独调试好获取一篇文章完整内容的新功能，再添加进该平台的代码中测试，最后再整合到整个项目里，用户可以自选是否要爬取该平台新闻的完整内容

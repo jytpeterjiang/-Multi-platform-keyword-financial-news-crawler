@@ -1,0 +1,54 @@
+网站链接：
+https://www.economist.com/search?q=apple&page=1
+已知参数解释：
+q：传入的关键词，例如apple
+page: 第几页，例如1，已知一页有10条新闻
+资料提供：
+request_headers.txt：包含请求头信息
+response_headers.txt：包含响应头信息
+response_example.html：包含响应的完整html文件,如果你要查看完整的数据，请定位到第8735行开始查看，建议你直接查看我提供给你的例子来定位新闻
+待提取的数据结构样例和位置：
+            "searchResults": [
+              {
+                "headline": "China’s smartphone champion has triumphed where Apple failed",
+                "rubric": "Jul 21, 2025 ... Ever since he co-founded Xiaomi in 2010, Lei Jun, the chief executive of the Chinese tech giant, has pulled off feat after feat of salesmanship. A decade ago he earned a Guinness World Record for selling 2.1m smartphones online in 24 hours. These days, though, he is not just flogging cheap phones.",
+                "url": "https://www.economist.com/business/2025/07/21/chinas-smartphone-champion-has-triumphed-where-apple-failed",
+                "image": {
+                  "url": "https://www.economist.com/content-assets/images/20250726_WBD001.jpg"
+                },
+                "thumbnail": {
+                  "url": "https://www.economist.com/content-assets/images/20250726_WBD001.jpg",
+                  "width": 500,
+                  "height": 300
+                },
+                "contentType": "article",
+                "contentId": "db65k61cjce9fr0pnp93fe4nungcl2d4"
+              },
+提取后的数据结构格式和顺序：
+{
+    "platform": "The_Economist",
+    "type": "main_post",
+    "title": headline,
+    "summary": rubric,
+    "content": "",
+    "likes_count": 0,
+    "comments_count": 0,
+    "reposts_count": 0,
+    "post_time": yyyy-mm-dd,
+    "url": url,
+    "created_at": "yyyy-mm-dd hh:mm:ss"
+}
+条目对应管辖和解释：
+title: headline
+summary: rubric省略号后的内容
+post_time: rubric省略号前的内容,例如Jul 21, 2025，但是需要转换成yyyy-mm-dd格式，即2025-07-21
+url: 位于rubric后的url
+created_at：创建这条信息的时间，格式为yyyy-mm-dd hh:mm:ss，请根据当前系统时间填写。
+保存文件：
+只输出这一个含有全部新闻的json
+命名为The_Economist_keyword_num_time.json
+keyword：传入的关键词
+time：创建该文件的时间，格式为yyyy-mm-dd hh:mm:ss，请根据当前系统时间填写。
+num：实际爬取的条数
+保存路径：到当前目录的data文件夹的对应关键词的文件夹下
+性能统计：输出平均每条新闻的爬取时间，总时间，以及总共爬取了多少条新闻
