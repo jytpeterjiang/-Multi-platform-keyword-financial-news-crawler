@@ -58,7 +58,7 @@
 ### 1. 克隆项目
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/jytpeterjiang/Multi-Platform-Keyword-Financial-News-Crawler.git
 cd news_crawler
 ```
 
