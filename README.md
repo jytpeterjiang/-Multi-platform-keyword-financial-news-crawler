@@ -18,7 +18,7 @@
 [
   {
     "platform": "平台名称",
-    "type": main_post,
+    "type": "main_post",
     "title": "文章标题",
     "summary": "文章摘要",
     "content": "文章完整内容（可选）",
